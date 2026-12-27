@@ -124,6 +124,7 @@ export default function Timeline({
       <div className="flex flex-col md:flex-row items-center justify-center md:justify-between gap-3 my-3 mx-4">
         {/* Dropdown & Checkbox */}
         <div
+          id="dimb-timeline-controls-top"
           className={`flex items-center gap-3 flex-wrap ${
             viewMode === "timeline" ? "md:opacity-90" : ""
           }`}

@@ -3,11 +3,13 @@
 /* remove if we use dark mode again sometime... */
 @custom-variant dark (&:where(.never-dark, .never-dark *));
 
+/*
 :root {
   --background: #ffffff;
   --foreground: #171717;
   color-scheme: light;
 }
+*/
 
 /*
 @media (prefers-color-scheme: dark) {
@@ -89,8 +91,9 @@
     --color-dimb-lgrey-800: #5e656a;
     --color-dimb-lgrey-900: #4f5559;
 }
-
+/*
 body {
   background: var(--background);
   color: var(--foreground);
 }
+*/
