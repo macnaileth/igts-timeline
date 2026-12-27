@@ -19,75 +19,75 @@
 */
 
 @theme inline {
-  --font-sans: var(--font-roboto), Arial, sans-serif;
-  --font-mono: var(--font-roboto-mono), monospace;
+    --font-sans: inherit;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-dimb-tstatus-closed: #B70000;
-  --color-dimb-tstatus-open: #38761D;
-  --color-dimb-tstatus-minor: #F1C232;
-  --color-dimb-tstatus-major: #CF8232;
+    --color-dimb-tstatus-closed: #B70000;
+    --color-dimb-tstatus-open: #38761D;
+    --color-dimb-tstatus-minor: #F1C232;
+    --color-dimb-tstatus-major: #CF8232;
 
-  --color-dimb-blue: #005EA9;
+    --color-dimb-blue: #005EA9;
 
-  --color-dimb-dblue-100: #586c96;
-  --color-dimb-dblue-200: #405787;
-  --color-dimb-dblue-300: #284278;
-  --color-dimb-dblue-400: #102D69;
-  --color-dimb-dblue-500: #0e295f;
-  --color-dimb-dblue-600: #0d2454;
-  --color-dimb-dblue-700: #0b1f4a;
-  --color-dimb-dblue-800: #0a1b3f;
-  --color-dimb-dblue-900: #081735;
+    --color-dimb-dblue-100: #586c96;
+    --color-dimb-dblue-200: #405787;
+    --color-dimb-dblue-300: #284278;
+    --color-dimb-dblue-400: #102D69;
+    --color-dimb-dblue-500: #0e295f;
+    --color-dimb-dblue-600: #0d2454;
+    --color-dimb-dblue-700: #0b1f4a;
+    --color-dimb-dblue-800: #0a1b3f;
+    --color-dimb-dblue-900: #081735;
 
-  --color-dimb-lblue-100: #76c3e0;
-  --color-dimb-lblue-200: #62badb;
-  --color-dimb-lblue-300: #4fb2d7;
-  --color-dimb-lblue-400: #3BA9D2;
-  --color-dimb-lblue-500: #3598bd;
-  --color-dimb-lblue-600: #2f87a8;
-  --color-dimb-lblue-700: #297693;
-  --color-dimb-lblue-800: #23657e;
-  --color-dimb-lblue-900: #1e5569;
+    --color-dimb-lblue-100: #76c3e0;
+    --color-dimb-lblue-200: #62badb;
+    --color-dimb-lblue-300: #4fb2d7;
+    --color-dimb-lblue-400: #3BA9D2;
+    --color-dimb-lblue-500: #3598bd;
+    --color-dimb-lblue-600: #2f87a8;
+    --color-dimb-lblue-700: #297693;
+    --color-dimb-lblue-800: #23657e;
+    --color-dimb-lblue-900: #1e5569;
 
-  --color-dimb-purple-100: #b55fa7;
-  --color-dimb-purple-200: #aa499a;
-  --color-dimb-purple-300: #a0328e;
-  --color-dimb-purple-400: #951B81;
-  --color-dimb-purple-500: #861874;
-  --color-dimb-purple-600: #68135a;
-  --color-dimb-purple-700: #59104d;
-  --color-dimb-purple-800: #4b0e41;
-  --color-dimb-purple-900: #3c0b34;
+    --color-dimb-purple-100: #b55fa7;
+    --color-dimb-purple-200: #aa499a;
+    --color-dimb-purple-300: #a0328e;
+    --color-dimb-purple-400: #951B81;
+    --color-dimb-purple-500: #861874;
+    --color-dimb-purple-600: #68135a;
+    --color-dimb-purple-700: #59104d;
+    --color-dimb-purple-800: #4b0e41;
+    --color-dimb-purple-900: #3c0b34;
 
-  --color-dimb-orange-100: #f29452;
-  --color-dimb-orange-200: #f08539;
-  --color-dimb-orange-300: #ee7521;
-  --color-dimb-orange-400: #EC6608;
-  --color-dimb-orange-500: #d45c07;
-  --color-dimb-orange-600: #bd5206;
-  --color-dimb-orange-700: #a54706;
-  --color-dimb-orange-800: #8e3d05;
-  --color-dimb-orange-900: #763304;
+    --color-dimb-orange-100: #f29452;
+    --color-dimb-orange-200: #f08539;
+    --color-dimb-orange-300: #ee7521;
+    --color-dimb-orange-400: #EC6608;
+    --color-dimb-orange-500: #d45c07;
+    --color-dimb-orange-600: #bd5206;
+    --color-dimb-orange-700: #a54706;
+    --color-dimb-orange-800: #8e3d05;
+    --color-dimb-orange-900: #763304;
 
-  --color-dimb-dgrey-100: #858789;
-  --color-dimb-dgrey-200: #737678;
-  --color-dimb-dgrey-300: #626567;
-  --color-dimb-dgrey-400: #505456;
-  --color-dimb-dgrey-500: #484c4d;
-  --color-dimb-dgrey-600: #404345;
-  --color-dimb-dgrey-700: #383b3c;
-  --color-dimb-dgrey-800: #303234;
-  --color-dimb-dgrey-900: #282a2b;
+    --color-dimb-dgrey-100: #858789;
+    --color-dimb-dgrey-200: #737678;
+    --color-dimb-dgrey-300: #626567;
+    --color-dimb-dgrey-400: #505456;
+    --color-dimb-dgrey-500: #484c4d;
+    --color-dimb-dgrey-600: #404345;
+    --color-dimb-dgrey-700: #383b3c;
+    --color-dimb-dgrey-800: #303234;
+    --color-dimb-dgrey-900: #282a2b;
 
-  --color-dimb-lgrey-100: #bac3c8;
-  --color-dimb-lgrey-200: #b1bac1;
-  --color-dimb-lgrey-300: #a7b2b9;
-  --color-dimb-lgrey-400: #9DA9B1;
-  --color-dimb-lgrey-500: #8d989f;
-  --color-dimb-lgrey-600: #7e878e;
-  --color-dimb-lgrey-700: #6e767c;
-  --color-dimb-lgrey-800: #5e656a;
-  --color-dimb-lgrey-900: #4f5559;
+    --color-dimb-lgrey-100: #bac3c8;
+    --color-dimb-lgrey-200: #b1bac1;
+    --color-dimb-lgrey-300: #a7b2b9;
+    --color-dimb-lgrey-400: #9DA9B1;
+    --color-dimb-lgrey-500: #8d989f;
+    --color-dimb-lgrey-600: #7e878e;
+    --color-dimb-lgrey-700: #6e767c;
+    --color-dimb-lgrey-800: #5e656a;
+    --color-dimb-lgrey-900: #4f5559;
 }
 
 body {
