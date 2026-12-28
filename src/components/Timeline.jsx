@@ -41,7 +41,7 @@ export default function Timeline({
   const trackRef = useRef(null);
   const containerRef = useRef(null);
 
-  // Beim Jahreswechsel Kategorie zurücksetzen und Scroll-Position resetten
+  // Reset category and scroll position on year change
   const handleYearChange = (newYear) => {
     if (!onYearChange || newYear < startYear || newYear > currentYear) return;
     setSelectedCategory("all");
